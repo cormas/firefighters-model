@@ -99,9 +99,9 @@ FFFirefightersModel >> basicLandscape [
 FFFirefightersModel >> basicStep [
 
 	<control>
-	(self @@ FFPlot) do: #newState.
-	(self @@ FFPlot) do: #updateState.
-	(self @@ FFFirefighter) do: #step
+	self askAll: FFPlot toDo: #newState.
+	self askAll: FFPlot toDo: #updateState.
+	self askAll: FFFirefighter toDo: #step
 	
 ]
 
